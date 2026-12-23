@@ -101,6 +101,10 @@ Hasan Yassin, Jawad Srour and Jawad Kourani. The source snapshot preserves the c
 
 [Download the technical report](docs/technical-report.pdf).
 
+## Windows release
+
+[Download the verified Windows x64 v1.0.0 release](https://github.com/Hasan-ysn/CPU-Performance-Analyzer/releases/tag/v1.0.0). Extract the complete ZIP and keep the generated assembly listing with the executable.
+
 ## License
 
 Project-owned source code is available under the [MIT License](LICENSE). Third-party components and dependencies retain their respective licenses.
